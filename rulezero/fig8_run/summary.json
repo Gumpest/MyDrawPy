@@ -1,0 +1,101 @@
+{
+  "scope": "Analytical illustration and exact binomial enumeration, no training or inference",
+  "gate": {
+    "lower": 0.125,
+    "upper": 0.75,
+    "illustrative": true
+  },
+  "formula_names": [
+    "Additive Gap + Difficulty",
+    "Gated Difficulty",
+    "Gated Positive Gap",
+    "Visual Bridging Reward"
+  ],
+  "display_divisors": [
+    2.0,
+    0.875,
+    0.875,
+    1.0
+  ],
+  "case_scores": [
+    {
+      "case": "Hard visual",
+      "text": 0.875,
+      "visual": 0.125,
+      "rewards": {
+        "Additive Gap + Difficulty": 1.625,
+        "Gated Difficulty": 0.765625,
+        "Gated Positive Gap": 0.75,
+        "Visual Bridging Reward": 0.375
+      },
+      "advantages": {
+        "Additive Gap + Difficulty": 1.4291504618027602,
+        "Gated Difficulty": 1.423988858876735,
+        "Gated Positive Gap": 1.3627702877384937,
+        "Visual Bridging Reward": 0.0
+      }
+    },
+    {
+      "case": "Moderate visual",
+      "text": 0.875,
+      "visual": 0.375,
+      "rewards": {
+        "Additive Gap + Difficulty": 1.125,
+        "Gated Difficulty": 0.546875,
+        "Gated Positive Gap": 0.5,
+        "Visual Bridging Reward": 0.75
+      },
+      "advantages": {
+        "Additive Gap + Difficulty": 0.43495883620084,
+        "Gated Difficulty": 0.4515086625706721,
+        "Gated Positive Gap": 0.5241424183609592,
+        "Visual Bridging Reward": 1.4142135623730951
+      }
+    },
+    {
+      "case": "Equal success",
+      "text": 0.5,
+      "visual": 0.5,
+      "rewards": {
+        "Additive Gap + Difficulty": 0.5,
+        "Gated Difficulty": 0.25,
+        "Gated Positive Gap": 0.0,
+        "Visual Bridging Reward": 0.0
+      },
+      "advantages": {
+        "Additive Gap + Difficulty": -0.8077806958015601,
+        "Gated Difficulty": -0.8682858895589849,
+        "Gated Positive Gap": -1.1531133203941102,
+        "Visual Bridging Reward": -1.4142135623730951
+      }
+    },
+    {
+      "case": "Mostly solved",
+      "text": 0.875,
+      "visual": 0.75,
+      "rewards": {
+        "Additive Gap + Difficulty": 0.375,
+        "Gated Difficulty": 0.21875,
+        "Gated Positive Gap": 0.125,
+        "Visual Bridging Reward": 0.375
+      },
+      "advantages": {
+        "Additive Gap + Difficulty": -1.0563286022020402,
+        "Gated Difficulty": -1.0072116318884226,
+        "Gated Positive Gap": -0.7337993857053429,
+        "Visual Bridging Reward": 0.0
+      }
+    }
+  ],
+  "proposed_no_gap_noise": {
+    "8": 0.13388061523437494,
+    "16": 0.10869993409141894,
+    "32": 0.08372175374796703
+  },
+  "optimal_visual_for_fixed_text": {
+    "ppt_sum": "0",
+    "current_gated_product": "lower, for text > 0",
+    "gated_positive_gap": "lower, for text > lower",
+    "proposed": "text / 2, for text > 0"
+  }
+}
